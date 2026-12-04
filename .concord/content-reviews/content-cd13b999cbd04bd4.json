@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-cd13b999cbd04bd4",
+  "semantic_id": "s-wf2npc",
+  "content_hash": "d130d809050522ff00c44dcaecf55774be2d212e7fa209d85e69c56439b58a19",
+  "verdict": "adequate",
+  "note": "One package-content obligation: include package.json.",
+  "reviewed_at": "2026-12-04T18:20:14.176Z"
+}

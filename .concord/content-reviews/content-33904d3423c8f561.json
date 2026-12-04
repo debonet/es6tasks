@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-33904d3423c8f561",
+  "semantic_id": "m-uikwpp",
+  "content_hash": "b4cb1d1ea0b9eeae17aa6f492c428a2835ab05d16ce9f1556251ab5d4911280f",
+  "verdict": "adequate",
+  "note": "The motive names the v3 README source and clearly describes the helper API language it preserves.",
+  "reviewed_at": "2026-12-04T13:24:08.457Z"
+}

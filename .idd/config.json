@@ -1,0 +1,6 @@
+{
+  "liveCoordination": {
+    "provider": "github-issues",
+    "claimSettleIntervalSeconds": 30
+  }
+}

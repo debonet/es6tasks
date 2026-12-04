@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-fae8e227639c28fb",
+  "semantic_id": "s-4b0njf",
+  "content_hash": "8f95e8e392bb1b8b9d149d1c476c823fbcac3008066c4156e6e568de33b00ebe",
+  "verdict": "adequate",
+  "note": "This specifies one independently decidable package-name fact, separate from package loading and commands.",
+  "reviewed_at": "2026-12-04T13:24:09.418Z"
+}

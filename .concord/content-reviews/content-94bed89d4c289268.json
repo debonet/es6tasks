@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-94bed89d4c289268",
+  "semantic_id": "s-u1dfpy",
+  "content_hash": "307dcec22f44c0683b5553e1686091ae28879124298213d52d3902df82f8fb5d",
+  "verdict": "adequate",
+  "note": "This states one rule: a settled derived Task drops further forwarded reports.",
+  "reviewed_at": "2026-12-04T13:51:25.570Z"
+}

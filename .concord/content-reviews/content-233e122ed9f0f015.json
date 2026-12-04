@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-233e122ed9f0f015",
+  "semantic_id": "s-at9c79",
+  "content_hash": "27857e9fe9152507a06ff8bb92251eaa6d163ff967a6dc5de526342b7943be4f",
+  "verdict": "adequate",
+  "note": "This states one input rule: static combinators accept arrays containing non-Promise values.",
+  "reviewed_at": "2026-12-04T13:51:33.541Z"
+}

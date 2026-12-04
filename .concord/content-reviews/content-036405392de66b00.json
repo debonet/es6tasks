@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-036405392de66b00",
+  "semantic_id": "s-nfgx6h",
+  "content_hash": "d118a59b12c28227f7af8b4dbe192da00d651560bc67daba8132e21d3f3f4b21",
+  "verdict": "adequate",
+  "note": "This statement specifies one independently verifiable requirement: loading the published package with require().",
+  "reviewed_at": "2026-12-04T13:36:25.445Z"
+}

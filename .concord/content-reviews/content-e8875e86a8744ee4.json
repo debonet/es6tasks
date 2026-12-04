@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-e8875e86a8744ee4",
+  "semantic_id": "s-kww7pb",
+  "content_hash": "f094499c0e1a20d0e993ffb0937cef19195bb7ef3ac3dd683504dd041d5c65a3",
+  "verdict": "adequate",
+  "note": "This states one ordering guarantee: each task delivers reports in emission order.",
+  "reviewed_at": "2026-12-04T13:39:57.715Z"
+}

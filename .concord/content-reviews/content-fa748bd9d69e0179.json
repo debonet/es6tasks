@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-fa748bd9d69e0179",
+  "semantic_id": "s-u6ixcl",
+  "content_hash": "9ca01d42c8f821846e872f0ac9f38be36107b3e77c1c8660995f86774660e00b",
+  "verdict": "adequate",
+  "note": "This specifies one behavior: calling fReport(x) does not throw.",
+  "reviewed_at": "2026-12-04T13:39:14.032Z"
+}

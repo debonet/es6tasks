@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-25bd815f540de9d2",
+  "semantic_id": "s-4sjrqf",
+  "content_hash": "fb2d399a6af503485308f073a56c792e59b38693e8a0761329fa391ea49fa3c7",
+  "verdict": "adequate",
+  "note": "One package rule: the npm tarball excludes repository tooling; tests and specs are separate rules.",
+  "reviewed_at": "2026-12-04T18:16:04.893Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-63bb3abbb380029c",
+  "semantic_id": "s-s3ho8a",
+  "content_hash": "c725c838a3e4b7d4c67db5299fcc3ad3354376a20b83915e08f799ea3c4b3d64",
+  "verdict": "adequate",
+  "note": "Given a Task, taskify returns the same instance; Promise and other-value cases are separate.",
+  "reviewed_at": "2026-12-04T13:48:10.762Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-09408bb0720bd29e",
+  "semantic_id": "s-6iwvrm",
+  "content_hash": "d11a79307c176ab31a1d0f78105a408b384824376562b4d02890ff4d0eb14acb",
+  "verdict": "needs-splitting",
+  "note": "The statement combines separate argument-position requirements for the report callback and wrapper call arguments.",
+  "reviewed_at": "2026-12-04T13:38:18.652Z"
+}

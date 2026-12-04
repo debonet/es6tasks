@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-973d3309821d0b1e",
+  "semantic_id": "s-io07jx",
+  "content_hash": "11960ce5fd56718500049ea9a48b7581e4d92e7e862a03e55ce8c3f0cab9cf94",
+  "verdict": "needs-splitting",
+  "note": "The statement combines independently testable fulfillment and rejection outcomes of the wrapped promise.",
+  "reviewed_at": "2026-12-04T13:38:18.946Z"
+}

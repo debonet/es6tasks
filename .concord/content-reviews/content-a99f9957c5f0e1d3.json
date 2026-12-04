@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-a99f9957c5f0e1d3",
+  "semantic_id": "m-uikwpp",
+  "content_hash": "0a76a229fc45bbdae7673c169e21385aa38a5ceeba7965af656ab07f48b42aa6",
+  "verdict": "adequate",
+  "note": "The motive points to the README API section and quotes the Task.async, taskify, and Promise behavior that records its intent.",
+  "reviewed_at": "2026-12-04T13:45:08.459Z"
+}

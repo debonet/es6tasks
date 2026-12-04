@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-0ec9c016cd8fe643",
+  "semantic_id": "s-nq3for",
+  "content_hash": "d1bd2ab82592f967ceb6e6ce8e1a16da2afe78ab1e38023f88fb7721771b5617",
+  "verdict": "adequate",
+  "note": "This states one contract: fReport(x) has no meaningful return value; non-throwing behavior is separate.",
+  "reviewed_at": "2026-12-04T13:39:44.807Z"
+}

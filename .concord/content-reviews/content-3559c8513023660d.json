@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-3559c8513023660d",
+  "semantic_id": "s-02605c",
+  "content_hash": "0b82e51e3f3ba0bf7908d83b9c193420149020c92a6008e4a2f16b18f84609cc",
+  "verdict": "adequate",
+  "note": "This states one independently testable compatibility requirement: Task is a Promise.",
+  "reviewed_at": "2026-12-04T13:46:09.514Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-d74846abd2fa3f16",
+  "semantic_id": "s-m8mhv7",
+  "content_hash": "49fdb1649b0241b54bf06abd3c5db9a3a53efba9868fc0944ef7f1286fd6ec93",
+  "verdict": "adequate",
+  "note": "This specifies one executor signature: the callbacks are supplied in the defined order.",
+  "reviewed_at": "2026-12-04T13:48:50.326Z"
+}

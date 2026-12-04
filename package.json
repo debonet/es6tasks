@@ -1,10 +1,16 @@
 {
   "name": "@debonet/es6tasks",
-  "version": "3.0.0",
+  "version": "4.0.1",
   "description": "ES6 Promises with progress reporting",
   "main": "src/es6tasks.js",
   "scripts": {
-    "test": "jest test/*test*"
+    "test": "jest test/*test*",
+    "validate": "concord validate",
+    "spec-coverage": "concord spec-coverage"
+  },
+  "files": [ "src/es6tasks.js" ],
+  "jest": {
+    "testPathIgnorePatterns": [ "/node_modules/", "/tmp/" ]
   },
   "repository": {
     "type": "git",
@@ -18,6 +24,8 @@
   },
   "homepage": "https://github.com/debonet/es6tasks#readme",
   "devDependencies": {
+    "@debonet/concord": "^0.0.10",
+    "@debonet/idd": "^0.1.50",
     "jest": "^29"
   }
 }

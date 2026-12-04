@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-34e7ab100c825ebd",
+  "semantic_id": "s-7c3p3m",
+  "content_hash": "6f5f509f476d7a067ad662c5db681e8229099877b84314c927832c2b3d78b7db",
+  "verdict": "adequate",
+  "note": "Task.async throws for a non-function argument; its returned function and callback behavior are separate.",
+  "reviewed_at": "2026-12-04T13:48:11.052Z"
+}

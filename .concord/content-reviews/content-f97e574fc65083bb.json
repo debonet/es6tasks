@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-f97e574fc65083bb",
+  "semantic_id": "m-7z6fjo",
+  "content_hash": "b7a26eb7b6861a0f336c8fa8a90ca80c0e009b867a71cb7f972ba6bc33a41d55",
+  "verdict": "adequate",
+  "note": "The motive quotes the report-forwarding contract, its handler-returned Task case, and the receiving task's suppression rule with unambiguous referents.",
+  "reviewed_at": "2026-12-04T13:20:31.019Z"
+}

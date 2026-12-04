@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-758607cafa258f05",
+  "semantic_id": "s-wf2npc",
+  "content_hash": "2f0bfd3c8184a1f7e3aae23e83c15d24a689f64d3c904fb99db4777460bc149b",
+  "verdict": "adequate",
+  "note": "One package-content obligation: include package.json; other named files are separate requirements.",
+  "reviewed_at": "2026-12-04T18:18:35.216Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-7b05b3ba379b720f",
+  "semantic_id": "s-esbypg",
+  "content_hash": "a65a82279f0d33d548e95f368b9bc308608980c165b37d3672ee066ddf8086d7",
+  "verdict": "adequate",
+  "note": "This statement specifies one release fact: the published package version is 4.0.1.",
+  "reviewed_at": "2026-12-04T13:36:26.043Z"
+}

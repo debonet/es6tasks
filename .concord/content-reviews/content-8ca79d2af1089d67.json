@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-8ca79d2af1089d67",
+  "semantic_id": "m-qa93ow",
+  "content_hash": "54ec23961c2bb46b5582739671c6b7c31fa325163b73954d9beb29fbcc8855aa",
+  "verdict": "adequate",
+  "note": "The motive quotes the request verbatim and identifies its referent as the npm package @debonet/es6tasks, so its context is self-contained.",
+  "reviewed_at": "2026-12-04T13:20:23.618Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-e8a6be3d4b89d0f3",
+  "semantic_id": "m-uwxeoa",
+  "content_hash": "77f84ef8c1ee8f82c2628993204e1ca507fa6f99f856f3243e80458a56fd9817",
+  "verdict": "adequate",
+  "note": "The motive names @debonet/es6tasks, cites the original human-written v3 README, and records its relevant observer contract in full, so its source and referent are durable.",
+  "reviewed_at": "2026-12-04T13:20:12.904Z"
+}

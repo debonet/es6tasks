@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-046170eb3a7b73ab",
+  "semantic_id": "s-q8sdnu",
+  "content_hash": "554e34a5999c2ab47047ff4db6689154263f07c244f9e4c6cbf27b1d97eba5b4",
+  "verdict": "adequate",
+  "note": "Calling the function returned by Task.async(fp) creates a Task; its argument and settlement rules are stated separately.",
+  "reviewed_at": "2026-12-04T13:38:08.473Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-a2109d0aeac4debe",
+  "semantic_id": "m-9reihc",
+  "content_hash": "c00a8c24cdb7b763e242a4d547287f1d3f88679cedcb8acfbcf493c8d79660e0",
+  "verdict": "adequate",
+  "note": "The motive preserves the accepted version decision and names the exact packages and resulting 4.0.1 and ^4.0.0 values.",
+  "reviewed_at": "2026-12-04T13:32:47.404Z"
+}

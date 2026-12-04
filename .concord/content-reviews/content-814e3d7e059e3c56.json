@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-814e3d7e059e3c56",
+  "semantic_id": "s-jkuw3h",
+  "content_hash": "e194faa3d1bdc4c5fc82241ca922818101a1ae740bcdac7838ddf875055f9850",
+  "verdict": "adequate",
+  "note": "This specifies one observer behavior: return values do not affect report delivery.",
+  "reviewed_at": "2026-12-04T13:49:36.767Z"
+}

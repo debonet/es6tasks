@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-2f56d8d1b7a804f6",
+  "semantic_id": "s-u6ixcl",
+  "content_hash": "a548187b6694110472a6e291d591f7f97ef50ba7cb09c0916b8265cdbe05a8ab",
+  "verdict": "adequate",
+  "note": "This states one contract: fReport(x) does not throw; return behavior is specified separately.",
+  "reviewed_at": "2026-12-04T13:49:49.089Z"
+}

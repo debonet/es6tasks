@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-b2e18b06c5cc8ab8",
+  "semantic_id": "s-m1xqqp",
+  "content_hash": "dd97bbf597e2d9dfa25bb34c6464654b92de64fa13d121af6b570c9add273c83",
+  "verdict": "adequate",
+  "note": "This states one method contract: Task.resolve matches Promise.resolve settlement behavior.",
+  "reviewed_at": "2026-12-04T13:47:19.330Z"
+}

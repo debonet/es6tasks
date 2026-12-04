@@ -1,0 +1,42 @@
+{
+  "name": "@debonet/es6tasks",
+  "suites": [
+    {
+      "name": "root",
+      "directories": [
+        "test"
+      ]
+    }
+  ],
+  "test_directories": [
+    "test"
+  ],
+  "intent_directories": [
+    "intent"
+  ],
+  "guidance_directories": [
+    "guidance"
+  ],
+  "languages": [
+    "javascript"
+  ],
+  "read_directories": [
+    "."
+  ],
+  "ignored_directories": [
+    ".git",
+    "node_modules",
+    "tmp",
+    "dist",
+    "coverage"
+  ],
+  "record_file": "test/interactive-passes.jsonl",
+  "coverage": {
+    "runs": [{ "name": "root", "directory": "." }],
+    "commands_before": [],
+    "source_directories": [ "src" ],
+    "review_file": "spec-coverage-review.md"
+  },
+  "observations_file": "observations.md",
+  "rules_files": [ "AGENTS.md" ]
+}

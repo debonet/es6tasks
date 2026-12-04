@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-d547ebbab4cd0711",
+  "semantic_id": "m-92gel0",
+  "content_hash": "7b4ece31e6d4daff7bc4a418b03cb43671ded7d373d4d9258b0ff136ea3e92fd",
+  "verdict": "adequate",
+  "note": "The motive quotes its README source and defines vp as the combinator input array, keeping its referents clear.",
+  "reviewed_at": "2026-12-04T13:45:04.532Z"
+}

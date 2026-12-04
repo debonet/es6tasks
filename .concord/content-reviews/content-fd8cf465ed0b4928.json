@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-fd8cf465ed0b4928",
+  "semantic_id": "s-oxnyiz",
+  "content_hash": "d65d35e26595b3e5b6763b8339f2386d5f0f555495eb1f60208af6ff4d38a869",
+  "verdict": "adequate",
+  "note": "One security requirement: the publish workflow must not use a long-lived npm token.",
+  "reviewed_at": "2026-12-04T18:18:23.228Z"
+}

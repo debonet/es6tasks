@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-6b838279dc94bf96",
+  "semantic_id": "s-fljg9y",
+  "content_hash": "a1aa91626a47ef63bd0645fa9cb41968b24547d53ba1dac87d936eb00747ca1e",
+  "verdict": "adequate",
+  "note": "This specifies one independently testable requirement: then returns a Task.",
+  "reviewed_at": "2026-12-04T13:47:07.385Z"
+}

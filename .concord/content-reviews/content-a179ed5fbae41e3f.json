@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-a179ed5fbae41e3f",
+  "semantic_id": "s-lou8ll",
+  "content_hash": "85e9174c3ed1c2aed59bbfce76cb803515fcd4f23fa6250a37edfbf6595d93e4",
+  "verdict": "adequate",
+  "note": "This specifies one delivery rule: reports delivered before observer attachment are not replayed.",
+  "reviewed_at": "2026-12-04T13:39:52.832Z"
+}

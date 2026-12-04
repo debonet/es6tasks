@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-ab1c5dbf6380d6e8",
+  "semantic_id": "s-t2inli",
+  "content_hash": "6d88955d476cafde88a42b245c44e9ceec656e20ca8666dc6a1e7465a19fb3ce",
+  "verdict": "adequate",
+  "note": "This specifies one forwarding case: a fulfillment handler returned Task contributes reports to the derived task.",
+  "reviewed_at": "2026-12-04T13:51:25.852Z"
+}

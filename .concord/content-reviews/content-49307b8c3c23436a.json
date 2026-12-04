@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-49307b8c3c23436a",
+  "semantic_id": "s-t7lry7",
+  "content_hash": "101fea024484d0277a2b39cf5b2aa66e7335cb1cc5f7afabf409a164e1d1071a",
+  "verdict": "adequate",
+  "note": "This specifies one observer behavior: an observer exception does not block other observers.",
+  "reviewed_at": "2026-12-04T13:49:36.463Z"
+}

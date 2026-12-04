@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-6842574d405dac04",
+  "semantic_id": "s-801ety",
+  "content_hash": "4e989ca15de4d1185361dd5ee982395a6015a06c5141177d1b13dde8d975288c",
+  "verdict": "adequate",
+  "note": "This states one handler requirement: then accepts the standard fulfillment handler.",
+  "reviewed_at": "2026-12-04T13:46:09.816Z"
+}

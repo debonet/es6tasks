@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-aa3180083d49fcc5",
+  "semantic_id": "m-uwxeoa",
+  "content_hash": "508cfdf67d08ddbc9385100e091cf4815375694dc95b01823da6c01aa3dd6e4f",
+  "verdict": "adequate",
+  "note": "The motive quotes the README source that establishes its intended Task, observer, and error-handling behavior; it is self-contained.",
+  "reviewed_at": "2026-12-04T13:44:51.296Z"
+}

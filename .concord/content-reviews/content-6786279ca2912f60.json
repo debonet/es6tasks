@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-6786279ca2912f60",
+  "semantic_id": "s-slx02z",
+  "content_hash": "41b0206ecea3aef1a7d166930548c662da51593a19e4b56caedffcf62df5ad4e",
+  "verdict": "adequate",
+  "note": "This specifies one combinator contract: Task.any matches Promise.any settlement behavior.",
+  "reviewed_at": "2026-12-04T13:52:19.128Z"
+}

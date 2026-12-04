@@ -173,9 +173,11 @@ Returns `x` unchanged if it is already a Task; wraps a Promise in a Task; otherw
 
 Identical to the equivalent `Promise.*` behavior.
 
-# Migration: 1.x to 3.0.0
+# Migration
 
-3.0.0 is a breaking release. There is no 2.x: the version jumps from 1.0.11 to 3.0.0 for version-family alignment with es6pledges and es6pacts. Deleted from 1.x:
+The current release is 4.0.1. Version 4.0.0 aligns the major version with `es6pledges` and `es6pacts`; the API is unchanged from 3.0.0. No code changes are needed when upgrading from 3.x.
+
+Version 3.0.0 was a breaking release. There is no 2.x: the version jumped from 1.0.11 to 3.0.0 for version-family alignment. Changes from 1.x:
 
 * The progress transformer chain. Handlers no longer feed one another; each observer receives the raw reported value, return values are ignored, and returning `undefined` no longer stops propagation.
 * The replay buffer. Reports are not stored; an observer attached after a report was delivered does not receive it.

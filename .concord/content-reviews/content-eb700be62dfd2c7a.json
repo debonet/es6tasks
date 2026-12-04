@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-eb700be62dfd2c7a",
+  "semantic_id": "s-q8sdnu",
+  "content_hash": "651df67533253363e56ab7b78e720c5240eab602a909ea0501a7859fcc289cc0",
+  "verdict": "adequate",
+  "note": "This states one contract: Task.async(fp) returns a function that creates a Task when called.",
+  "reviewed_at": "2026-12-04T13:47:49.609Z"
+}

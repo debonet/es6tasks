@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-24b8c9e596549787",
+  "semantic_id": "s-t7lry7",
+  "content_hash": "586afd4efb5238a3c01bcea61c9353556955f07d82c91a13eb0c106316ffd764",
+  "verdict": "adequate",
+  "note": "This specifies one behavior: an observer exception does not prevent later observers from receiving the report.",
+  "reviewed_at": "2026-12-04T13:39:13.404Z"
+}

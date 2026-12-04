@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-ec24f65483f70ce7",
+  "semantic_id": "s-s3ho8a",
+  "content_hash": "e61d272d7735dbe925be10b8bb4611d8cf9f23ca23de346f69ca99098a4d9402",
+  "verdict": "adequate",
+  "note": "Given a Task, taskify returns the same instance; this is one independently testable contract.",
+  "reviewed_at": "2026-12-04T13:38:23.201Z"
+}

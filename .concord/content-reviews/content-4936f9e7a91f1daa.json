@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-4936f9e7a91f1daa",
+  "semantic_id": "s-krysn8",
+  "content_hash": "3446d51226ffc93bec3118b93a4c638835cbca7d5b23fbd0d7af073ab7b9b818",
+  "verdict": "needs-splitting",
+  "note": "Publication and OIDC authentication are separately verifiable obligations; each could be present while the other is absent.",
+  "reviewed_at": "2026-12-04T18:18:29.401Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-450e59cacab3afc0",
+  "semantic_id": "s-md1kno",
+  "content_hash": "4ccf7ccf95bf60ae47fec7e2b2bd5791eb9889531cc743db8e6455957e40c570",
+  "verdict": "adequate",
+  "note": "This states one derived-task rule: catch forwards its source Task reports unchanged.",
+  "reviewed_at": "2026-12-04T13:50:43.779Z"
+}

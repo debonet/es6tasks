@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-a6fd19e8efdbcd49",
+  "semantic_id": "s-fkmyko",
+  "content_hash": "4ef3d3d8fdf96d679a738aadd955122e9a5680fb96f96921ab5a5b02e97312f9",
+  "verdict": "adequate",
+  "note": "This specifies one behavior: progress(f) registers f as an observer.",
+  "reviewed_at": "2026-12-04T13:48:49.758Z"
+}

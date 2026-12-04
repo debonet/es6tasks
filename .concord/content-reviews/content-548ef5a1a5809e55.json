@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-548ef5a1a5809e55",
+  "semantic_id": "s-apzss6",
+  "content_hash": "fa1e7c5589a9641b59bb36d32a6e0a845adda399784086286f52f0ce6b1b54f1",
+  "verdict": "adequate",
+  "note": "Only Task members emit reports from combined tasks; non-Task members have no Task report stream.",
+  "reviewed_at": "2026-12-04T13:52:27.511Z"
+}

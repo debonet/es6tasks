@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-318c4c2309229f2c",
+  "semantic_id": "s-iynx3h",
+  "content_hash": "6695f79f319b48f9a7808ad55f0def11c6704fcc6c88537730a02d02016a677e",
+  "verdict": "adequate",
+  "note": "This states one command mapping for validate; package.json declares the matching Concord command.",
+  "reviewed_at": "2026-12-04T13:20:45.692Z"
+}

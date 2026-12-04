@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-956d98ff0528bfdf",
+  "semantic_id": "s-nfgx6h",
+  "content_hash": "458fb6fde398095d05c93072b07b95a53340859fe674856b6a3609105840c6ed",
+  "verdict": "adequate",
+  "note": "This specifies one independently decidable package-loading outcome, distinct from the adjacent package-name statement.",
+  "reviewed_at": "2026-12-04T13:24:09.099Z"
+}

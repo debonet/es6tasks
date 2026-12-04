@@ -1,5 +1,4 @@
-// v2 continuity suite per specs/v3-v2compat.md (7 PORT, 7 ADAPT, 0 DROP)
-// ported from /Users/jsd/@aios/tmp/v2ref/es6tasks/test/es6tasks.test.js
+// Promise-subclass compatibility tests for the API described by specs/task-api.md.
 const Task = require( "../src/es6tasks.js" );
 
 // ---------------------------------------------------------------------------
@@ -8,7 +7,9 @@ function delay( dtm ){
 }
 
 // ---------------------------------------------------------------------------
-test("simple syncronous task progress reports", async ()=>{
+// @proves s-02605c@61f07ad
+// @proves s-m8mhv7@c22d891
+/* {#t-o6xfrm} */ test("simple syncronous task progress reports", async ()=>{
 	let s = "";
 
 	const task = new Task((fOk, fErr, fReport)=>{
@@ -24,7 +25,8 @@ test("simple syncronous task progress reports", async ()=>{
 
 
 // ---------------------------------------------------------------------------
-test("multple syncronous task reports all get captured", async ()=>{
+// @proves s-kww7pb@ed47ab1
+/* {#t-nspihz} */ test("multple syncronous task reports all get captured", async ()=>{
 	let s = "";
 
 	const task = new Task((fOk, fErr, fReport)=>{
@@ -40,7 +42,9 @@ test("multple syncronous task reports all get captured", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("simple asyncronous task reports", async ()=>{
+// @proves s-ov2pli@c9120a3
+// @proves s-kww7pb@ed47ab1
+/* {#t-mj5smo} */ test("simple asyncronous task reports", async ()=>{
 	let s = "";
 
 	const task = new Task((fOk, fErr, fReport)=>{
@@ -60,7 +64,9 @@ test("simple asyncronous task reports", async ()=>{
 
 
 // ---------------------------------------------------------------------------
-test("simple multiple asyncronous task reports", async ()=>{
+// @proves s-ov2pli@c9120a3
+// @proves s-kww7pb@ed47ab1
+/* {#t-p1eoc8} */ test("simple multiple asyncronous task reports", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -81,7 +87,9 @@ test("simple multiple asyncronous task reports", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("tasks report 0", async ()=>{
+// @proves s-sy9q1h@76d2f33
+// @proves s-kww7pb@ed47ab1
+/* {#t-qh9v5p} */ test("tasks report 0", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -100,7 +108,9 @@ test("tasks report 0", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("promise chains", async ()=>{
+// @proves s-fljg9y@2abff1a
+// @proves s-wv4cpg@a2481c1
+/* {#t-82230a} */ test("promise chains", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -122,7 +132,10 @@ test("promise chains", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("rejections", async ()=>{
+// @proves s-801ety@72d1d1a
+// @proves s-wyyn8s@9cd5491
+// @proves s-3ftykx@6917665
+/* {#t-lrjox4} */ test("rejections", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -142,7 +155,9 @@ test("rejections", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("finally", async ()=>{
+// @proves s-aj72ri@a0e6335
+// @proves s-rs1tv5@c9b9540
+/* {#t-o9h92g} */ test("finally", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -164,7 +179,9 @@ test("finally", async ()=>{
 
 
 // ---------------------------------------------------------------------------
-test("then chaining to new Task", async ()=>{
+// @proves s-t2inli@387b531
+// @proves s-wv4cpg@a2481c1
+/* {#t-xn4c6o} */ test("then chaining to new Task", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -199,7 +216,10 @@ test("then chaining to new Task", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("then chaining to non-task", async ()=>{
+// @proves s-801ety@72d1d1a
+// @proves s-fljg9y@2abff1a
+// @proves s-wv4cpg@a2481c1
+/* {#t-4pufgq} */ test("then chaining to non-task", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -225,7 +245,9 @@ test("then chaining to non-task", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("catch chaining to new Task", async ()=>{
+// @proves s-3ftykx@6917665
+// @proves s-4q3653@2e43161
+/* {#t-ekgf76} */ test("catch chaining to new Task", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -260,7 +282,9 @@ test("catch chaining to new Task", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("catch chaining to non-task", async ()=>{
+// @proves s-3ftykx@6917665
+// @proves s-md1kno@273e650
+/* {#t-xo1gyo} */ test("catch chaining to non-task", async ()=>{
 	let s = "";
 
 	const task = new Task(async (fOk, fErr, fReport)=>{
@@ -286,7 +310,11 @@ test("catch chaining to non-task", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("Task.allSettled", async ()=>{
+// @proves s-3hkq7v@66d0ca3
+// @proves s-uk2ty0@52eda13
+// @proves s-57q12u@2e10a8b
+// @proves s-s7mckj@5e2ceca
+/* {#t-ygfqce} */ test("Task.allSettled", async ()=>{
 	let s = "";
 
 	await Task.allSettled([
@@ -312,7 +340,11 @@ test("Task.allSettled", async ()=>{
 });
 
 // ---------------------------------------------------------------------------
-test("Task.all", async ()=>{
+// @proves s-rp5pqs@8ab3683
+// @proves s-7kqb0f@46c50f0
+// @proves s-57q12u@2e10a8b
+// @proves s-s7mckj@5e2ceca
+/* {#t-na7kvz} */ test("Task.all", async ()=>{
 	let s = "";
 
 	await Task.all([

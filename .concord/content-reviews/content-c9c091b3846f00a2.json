@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-c9c091b3846f00a2",
+  "semantic_id": "s-8fjdir",
+  "content_hash": "d975e8925e2cb63af56e1dba989c3a6ca1412bee671ee76304b122f5c03ddf30",
+  "verdict": "adequate",
+  "note": "This states one delivery rule: observers attached before queued delivery receive the report; the example illustrates it.",
+  "reviewed_at": "2026-12-04T13:39:57.400Z"
+}

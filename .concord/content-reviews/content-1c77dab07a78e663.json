@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-1c77dab07a78e663",
+  "semantic_id": "s-oxnyiz",
+  "content_hash": "1e23682c2e84924a4fec88761af2d4b0b106ff561bdd78c10796d64f802604a5",
+  "verdict": "adequate",
+  "note": "One security obligation: the workflow does not use a long-lived npm token.",
+  "reviewed_at": "2026-12-04T18:16:00.046Z"
+}

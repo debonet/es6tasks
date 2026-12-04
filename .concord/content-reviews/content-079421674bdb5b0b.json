@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-079421674bdb5b0b",
+  "semantic_id": "s-jkuw3h",
+  "content_hash": "c918d3922f7f62fe7ac0e5deedf106d81d1e4d28e9755d9e1d3bdb32233e6dd9",
+  "verdict": "adequate",
+  "note": "This defines one observer guarantee: observer return values do not affect delivery to other observers.",
+  "reviewed_at": "2026-12-04T13:39:17.578Z"
+}

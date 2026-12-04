@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-1bb6fc0ed517fb04",
+  "semantic_id": "s-f2ngn7",
+  "content_hash": "deba465a1c060365f2bafbd881d1ad38b6119c7e5d1a1738b59deb6430ec8df2",
+  "verdict": "adequate",
+  "note": "For other values, taskify returns a fulfilled Task containing the value; Task and Promise cases are separate.",
+  "reviewed_at": "2026-12-04T13:48:50.042Z"
+}

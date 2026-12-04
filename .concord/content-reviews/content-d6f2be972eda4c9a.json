@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-d6f2be972eda4c9a",
+  "semantic_id": "s-iynx3h",
+  "content_hash": "687c1e2f22dfbe209a0e7d183f43392011e26d434b09d85a684170598a0b192d",
+  "verdict": "adequate",
+  "note": "This statement defines the validate script invocation; build commands are stated separately.",
+  "reviewed_at": "2026-12-04T13:36:26.333Z"
+}

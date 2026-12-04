@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-4e75ad63f147a5ea",
+  "semantic_id": "s-ksbgxi",
+  "content_hash": "0dbb697faed9f048e0d5903a231db35b786136669b4c3a0f25506945f65ca577",
+  "verdict": "adequate",
+  "note": "One package-content requirement: the tarball includes the four named files; exclusions are stated separately.",
+  "reviewed_at": "2026-12-04T18:14:14.657Z"
+}

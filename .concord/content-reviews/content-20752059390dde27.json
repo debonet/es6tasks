@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-20752059390dde27",
+  "semantic_id": "s-v57asx",
+  "content_hash": "d42e0b65f148bf3cc02aa1c186f3320524b6eddf3a06358d1f8e275c40d8cbe6",
+  "verdict": "needs-splitting",
+  "note": "This combines three independent CI gates: Concord validation, Jest, and spec coverage.",
+  "reviewed_at": "2026-12-04T18:11:49.034Z"
+}

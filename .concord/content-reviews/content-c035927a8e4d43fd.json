@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-c035927a8e4d43fd",
+  "semantic_id": "s-qwqp6q",
+  "content_hash": "0d9099c43089094d14f7a1efd05816c69beaccb158cce6f745205736b1872a1f",
+  "verdict": "adequate",
+  "note": "One package-content obligation: include README.md.",
+  "reviewed_at": "2026-12-04T18:20:13.532Z"
+}

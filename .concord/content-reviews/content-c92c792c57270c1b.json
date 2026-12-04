@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-c92c792c57270c1b",
+  "semantic_id": "s-oxnyiz",
+  "content_hash": "a299a0eb10970d8c5d03f1e574fe63fe9ca588e0f987c61f64b0d7f8c8caa67f",
+  "verdict": "adequate",
+  "note": "One security obligation: exclude long-lived npm tokens.",
+  "reviewed_at": "2026-12-04T18:20:13.213Z"
+}

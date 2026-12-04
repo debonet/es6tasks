@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-cde80fd01df47ab1",
+  "semantic_id": "s-44abp7",
+  "content_hash": "e8c6bd7f587952d02038207da663cabb6401c7e34b36904baa63a052d590223f",
+  "verdict": "adequate",
+  "note": "One package-content obligation: include LICENSE.",
+  "reviewed_at": "2026-12-04T18:20:13.858Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-6c57adaaf691aced",
+  "semantic_id": "s-wyyn8s",
+  "content_hash": "26b22221ba7f7098dd8cf82c2b9eb260a8ae83849044f70f3d122894c8ef497b",
+  "verdict": "adequate",
+  "note": "This specifies one handler requirement: then accepts the standard rejection handler; fulfillment and return behavior are separate.",
+  "reviewed_at": "2026-12-04T13:47:01.627Z"
+}

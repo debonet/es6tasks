@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-db6283105514aaa4",
+  "semantic_id": "s-4b0njf",
+  "content_hash": "73c2cb4060dabd206c2fb6243b2d3c2b3e3975b932e1affb0fa7de13358ec80b",
+  "verdict": "needs-splitting",
+  "note": "The statement has two independently decidable claims: package name and require-able entry point. Split these into separate package boundary obligations.",
+  "reviewed_at": "2026-12-04T13:20:45.082Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-2a181856f4c28c04",
+  "semantic_id": "m-jjqnzn",
+  "content_hash": "68eb68a6d037cb311428bf9938e98a75808655420a5e0c2ce3004b16d4e6815b",
+  "verdict": "adequate",
+  "note": "The motive identifies its README as the human-written v3 README in this package history and preserves the request to update that text for recent changes.",
+  "reviewed_at": "2026-12-04T13:20:44.783Z"
+}

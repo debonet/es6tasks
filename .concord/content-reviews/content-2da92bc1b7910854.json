@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-2da92bc1b7910854",
+  "semantic_id": "s-seaftk",
+  "content_hash": "f265da7fd9e4418f79ffef6c9bba68cf09ae286541ce3f4caef7a65209339309",
+  "verdict": "adequate",
+  "note": "This states one ordering rule: observers receive each report in attachment order.",
+  "reviewed_at": "2026-12-04T13:49:04.562Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-64f686fd485b0a78",
+  "semantic_id": "s-iynx3h",
+  "content_hash": "a22adef1a64657ff892dffd5d88655c959f9050cfcb9fed8b8ab70575763bcc2",
+  "verdict": "adequate",
+  "note": "The statement specifies one command contract: npm run validate runs concord validate from the project root.",
+  "reviewed_at": "2026-12-04T18:11:37.626Z"
+}

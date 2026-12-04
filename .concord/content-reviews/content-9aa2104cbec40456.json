@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-9aa2104cbec40456",
+  "semantic_id": "s-oxnyiz",
+  "content_hash": "877245b54c292ac3c54a8be93de17da27712c4683cf707b41ca20aab37b40c26",
+  "verdict": "adequate",
+  "note": "One requirement: the workflow excludes a long-lived npm token.",
+  "reviewed_at": "2026-12-04T18:11:48.722Z"
+}

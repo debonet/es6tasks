@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-fb612a4d251df9ce",
+  "semantic_id": "s-8tiyc4",
+  "content_hash": "47e483384dc6115d750b60f576a8721cb70d54f90f0bfd218e4fabb0f92fb7c4",
+  "verdict": "adequate",
+  "note": "This states one return contract: progress(f) returns the same task; observer registration is separate.",
+  "reviewed_at": "2026-12-04T13:49:03.976Z"
+}

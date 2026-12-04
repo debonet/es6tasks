@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-917f931ebbeebed3",
+  "semantic_id": "s-m1xqqp",
+  "content_hash": "1d028cf02a8b677928aca63950129d11b7c94f00b72008cacdadfd423baae177",
+  "verdict": "adequate",
+  "note": "This statement defines one settlement equivalence for Task.resolve(x) and Promise.resolve(x).",
+  "reviewed_at": "2026-12-04T13:37:36.854Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-81ab5771d73c810f",
+  "semantic_id": "s-3ftykx",
+  "content_hash": "e608e20413fb6e4306b26d8e56ac37a9bd3bfa3d711a68b09d4a6b62501af74e",
+  "verdict": "adequate",
+  "note": "This statement defines one independently testable equivalence: catch(f) behaves like then(undefined, f).",
+  "reviewed_at": "2026-12-04T13:37:36.267Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-10759748538b8556",
+  "semantic_id": "s-aj72ri",
+  "content_hash": "cdaf2b4a419474fd56d42c24479d6b2c288cd6f12e6e1a681f9645f6fb3a0a38",
+  "verdict": "adequate",
+  "note": "This specifies one finally outcome: normal completion of f preserves the source rejection reason.",
+  "reviewed_at": "2026-12-04T13:47:14.349Z"
+}

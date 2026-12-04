@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-3ec39fdcc45bb2fe",
+  "semantic_id": "s-un1x1x",
+  "content_hash": "7cbaea6bc81a8c03c232e2471a775e5fc4a9fecbc48c1f50c85fa2ea3901f868",
+  "verdict": "adequate",
+  "note": "This states one method contract: Task.reject matches Promise.reject settlement behavior.",
+  "reviewed_at": "2026-12-04T13:47:19.624Z"
+}

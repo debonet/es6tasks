@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-f16fefed22b698c1",
+  "semantic_id": "s-5j9l14",
+  "content_hash": "75f183c06b5853ccf0b1ee2eaa968779667a568c37c3e7ecd9d55aa08c1cd144",
+  "verdict": "adequate",
+  "note": "One CI gate: concord validate runs before publication.",
+  "reviewed_at": "2026-12-04T18:14:02.626Z"
+}

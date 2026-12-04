@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-4e41809594ab85ac",
+  "semantic_id": "s-s0hbo2",
+  "content_hash": "5c785995040cfd3ff5c357ef5e9f434229affada8f2f87b0aa869330c09ec1ab",
+  "verdict": "needs-splitting",
+  "note": "The statement combines tag triggering, tag verification, three CI gates, OIDC publishing, and the no-long-lived-token constraint; each can pass or fail independently.",
+  "reviewed_at": "2026-12-04T18:09:22.234Z"
+}

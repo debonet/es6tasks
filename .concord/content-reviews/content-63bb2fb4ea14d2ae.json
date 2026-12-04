@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-63bb2fb4ea14d2ae",
+  "semantic_id": "m-9reihc",
+  "content_hash": "539ae735d91bc0a03aab08683389dc196440a18dc6437421d600b163b7fb9375",
+  "verdict": "adequate",
+  "note": "The motive preserves the ruling and names the es6tasks version plus es6pacts dependency range explicitly.",
+  "reviewed_at": "2026-12-04T13:45:25.218Z"
+}

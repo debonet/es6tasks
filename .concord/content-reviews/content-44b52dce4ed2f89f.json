@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-44b52dce4ed2f89f",
+  "semantic_id": "s-5j9l14",
+  "content_hash": "b02391c7d67cd3e57f22458968a3d7e6e044bbcfa3744a53022a8f4c3c7d9140",
+  "verdict": "adequate",
+  "note": "One CI obligation: run concord validate before publication.",
+  "reviewed_at": "2026-12-04T18:20:11.284Z"
+}

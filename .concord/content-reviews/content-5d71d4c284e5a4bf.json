@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-5d71d4c284e5a4bf",
+  "semantic_id": "s-sy9q1h",
+  "content_hash": "a6c6894a78447195cd72e2db455c4bd20db03d92e89239fb9de88d1768e0d68b",
+  "verdict": "adequate",
+  "note": "This states one observer contract: every observer receives the original fReport value.",
+  "reviewed_at": "2026-12-04T13:49:04.263Z"
+}

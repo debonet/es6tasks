@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-b098d6dcac8446ea",
+  "semantic_id": "s-zemlpn",
+  "content_hash": "739c4af5e219c3ef8d3b6e26cea20cb47644b0fd74c1f7e64064ee54d6b32904",
+  "verdict": "adequate",
+  "note": "The wrapped function receives caller arguments after the report callback; this is one argument-forwarding contract.",
+  "reviewed_at": "2026-12-04T13:48:02.223Z"
+}

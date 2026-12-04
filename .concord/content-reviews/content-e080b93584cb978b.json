@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-e080b93584cb978b",
+  "semantic_id": "s-m8smcm",
+  "content_hash": "78e8651872f2b30a06a8e3fdc78214f859565c48f08ac8ec0604b677c7f02726",
+  "verdict": "adequate",
+  "note": "This statement defines one command contract: spec-coverage runs Concord coverage from the project root.",
+  "reviewed_at": "2026-12-04T13:37:26.935Z"
+}

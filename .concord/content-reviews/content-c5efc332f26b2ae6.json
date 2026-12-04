@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-c5efc332f26b2ae6",
+  "semantic_id": "s-ov2pli",
+  "content_hash": "31c42787ed8ddeab9b7f245e0315d21e820caaa0f33335e29314a657d1576db5",
+  "verdict": "adequate",
+  "note": "This states one timing requirement: observer delivery is asynchronous, never synchronous.",
+  "reviewed_at": "2026-12-04T13:39:48.697Z"
+}

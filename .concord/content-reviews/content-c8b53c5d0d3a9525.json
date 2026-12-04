@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-c8b53c5d0d3a9525",
+  "semantic_id": "s-1om4pj",
+  "content_hash": "2fd0f91feea9fc8b757e55d14abf4dc4dcfb992cc63565e35f676cd641145b06",
+  "verdict": "adequate",
+  "note": "This specifies one behavior: exceptions thrown by observers are surfaced asynchronously.",
+  "reviewed_at": "2026-12-04T13:39:13.706Z"
+}

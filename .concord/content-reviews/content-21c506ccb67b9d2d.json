@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-21c506ccb67b9d2d",
+  "semantic_id": "s-rp5pqs",
+  "content_hash": "dfa01bd8908fa924a673aa7f54c476d292c2209180d1f92ac79d4b337d76dec6",
+  "verdict": "adequate",
+  "note": "This states one input rule: static combinators accept arrays of Tasks; Promise and other values are separate.",
+  "reviewed_at": "2026-12-04T13:51:26.131Z"
+}

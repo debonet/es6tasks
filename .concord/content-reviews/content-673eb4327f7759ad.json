@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-673eb4327f7759ad",
+  "semantic_id": "s-57q12u",
+  "content_hash": "3d615618928b672502cfa77ff330ae6cfb712c2c100e9f1899bd840c7f3a7f67",
+  "verdict": "adequate",
+  "note": "This specifies one report-shape requirement: task contains the member input index.",
+  "reviewed_at": "2026-12-04T13:52:18.844Z"
+}

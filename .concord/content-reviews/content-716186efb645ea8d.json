@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-716186efb645ea8d",
+  "semantic_id": "s-2p197z",
+  "content_hash": "e061c93a056c61a7e7e5388f8aa079de4dddaf6ae6fb08248ccc098e84557338",
+  "verdict": "adequate",
+  "note": "One release check: the workflow verifies the pushed tag matches the package version.",
+  "reviewed_at": "2026-12-04T18:14:02.312Z"
+}

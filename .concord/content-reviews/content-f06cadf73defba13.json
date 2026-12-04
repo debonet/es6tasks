@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-f06cadf73defba13",
+  "semantic_id": "s-zsnpcu",
+  "content_hash": "1e0bdf5b79216a8b48bf5856ff417a69eb12b89ec5bae8e4374b049814a91d53",
+  "verdict": "adequate",
+  "note": "One CI requirement: run concord spec-coverage before publication.",
+  "reviewed_at": "2026-12-04T18:18:22.909Z"
+}

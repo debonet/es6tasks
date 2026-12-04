@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-5ca441b0cb1c8f23",
+  "semantic_id": "s-2zrssx",
+  "content_hash": "9518b21df611ecfe07e15f7c9dcb2f01fc66a27efdf2d7778fa96aa8332a4d16",
+  "verdict": "adequate",
+  "note": "This gives one command-to-outcome contract for npm test, confirmed by package.json.",
+  "reviewed_at": "2026-12-04T13:24:09.753Z"
+}

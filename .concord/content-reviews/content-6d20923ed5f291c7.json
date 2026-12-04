@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-6d20923ed5f291c7",
+  "semantic_id": "s-74xtxs",
+  "content_hash": "0e133fcd7d07cae59ed857f60630f71f2d96f1baf0b723d48f1f9f6d87cc087c",
+  "verdict": "needs-splitting",
+  "note": "The line combines separate requirements for accepted then handlers and the derived return type.",
+  "reviewed_at": "2026-12-04T13:37:27.281Z"
+}

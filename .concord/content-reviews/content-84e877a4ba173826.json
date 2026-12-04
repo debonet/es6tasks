@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-84e877a4ba173826",
+  "semantic_id": "s-7c3p3m",
+  "content_hash": "e479447a92224e1aa46d4910e9aecefa62438be4c2058542f747b52a4d89458a",
+  "verdict": "adequate",
+  "note": "Task.async(fp) has one independently testable argument validation behavior: it throws for a non-function.",
+  "reviewed_at": "2026-12-04T13:38:18.363Z"
+}

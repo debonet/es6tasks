@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-827d4b1bf24264a9",
+  "semantic_id": "m-uikwpp",
+  "content_hash": "b8da9eabec64fd6de2bddfaaf8f77617773ccfe6500b780343e33c3ea9474241",
+  "verdict": "adequate",
+  "note": "The motive cites the original human-written README, names Task.async and Task.taskify, and includes enough contract context to understand the standard Promise methods it discusses.",
+  "reviewed_at": "2026-12-04T13:32:21.385Z"
+}

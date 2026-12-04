@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-69f1e3449a48f8a9",
+  "semantic_id": "s-cm61vi",
+  "content_hash": "85928d782eb9e46f4b87937692f3d20e2b6f14460d7c9f6a1aef6b32253acf35",
+  "verdict": "adequate",
+  "note": "This states one delivery rule: reports emitted after settlement are dropped.",
+  "reviewed_at": "2026-12-04T13:50:28.711Z"
+}

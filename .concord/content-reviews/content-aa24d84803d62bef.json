@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-aa24d84803d62bef",
+  "semantic_id": "s-7yz2y6",
+  "content_hash": "bdd7e1da9d89d0911104ec3ea96830e85c7469ae23b6127c4dd50f1dd9f2e2c8",
+  "verdict": "adequate",
+  "note": "One package-content rule: the npm tarball excludes specifications; tooling and tests are separate rules.",
+  "reviewed_at": "2026-12-04T18:16:12.544Z"
+}

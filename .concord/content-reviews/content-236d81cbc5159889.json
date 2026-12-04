@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-236d81cbc5159889",
+  "semantic_id": "s-4sjrqf",
+  "content_hash": "8c4eb76753db803d33e0886d21e7d5999002cdfaaee438dbc0cb90a9eb20827a",
+  "verdict": "adequate",
+  "note": "One package-content obligation: exclude repository tooling; test and specification exclusions are separate requirements.",
+  "reviewed_at": "2026-12-04T18:18:42.612Z"
+}

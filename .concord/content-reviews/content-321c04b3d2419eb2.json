@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-321c04b3d2419eb2",
+  "semantic_id": "s-rs1tv5",
+  "content_hash": "2d7fc99c9e4760772ec24bf32e0c7cbb3784e388c09375caad24f80de27e8cce",
+  "verdict": "adequate",
+  "note": "This specifies one derived-task rule: finally forwards source reports unchanged; other derived methods and returned Tasks are separate.",
+  "reviewed_at": "2026-12-04T13:51:11.670Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-bf44a002a0936770",
+  "semantic_id": "s-ovkbkj",
+  "content_hash": "18acb9d61290dd8108eb08b4b38c8483bf6279f165a0b172d8b5486b07b5c3ba",
+  "verdict": "needs-splitting",
+  "note": "The statement groups member-index reporting and report-value preservation, which are independently verifiable.",
+  "reviewed_at": "2026-12-04T13:41:04.308Z"
+}

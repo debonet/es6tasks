@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-079ad9cf7bf09076",
+  "semantic_id": "s-8aqzd7",
+  "content_hash": "dd9ce117e2795c9bb149fc750b04de8496acf18909f78d96efe511a403e93c44",
+  "verdict": "needs-splitting",
+  "note": "The line groups report forwarding across then, catch, and finally, which are independently testable methods.",
+  "reviewed_at": "2026-12-04T13:40:48.563Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-9df0c13902040413",
+  "semantic_id": "s-krysn8",
+  "content_hash": "da4a46ebb2d61ac601eef9044953e1379362b85fad37487faa1f0c0d52dfd49a",
+  "verdict": "adequate",
+  "note": "One publishing requirement: the workflow publishes the public npm package using GitHub OIDC trusted publishing.",
+  "reviewed_at": "2026-12-04T18:14:14.357Z"
+}

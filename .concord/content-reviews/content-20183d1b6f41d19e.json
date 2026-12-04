@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-20183d1b6f41d19e",
+  "semantic_id": "s-ov2pli",
+  "content_hash": "687c49851c7bd109ea7687f3da37b27a8b4a8e0ab88feedd633886fbec886f28",
+  "verdict": "adequate",
+  "note": "This states one timing rule: observer delivery is asynchronous, not synchronous.",
+  "reviewed_at": "2026-12-04T13:49:54.926Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-96ad33b345b03899",
+  "semantic_id": "s-3hkq7v",
+  "content_hash": "8685f5e360b67dee5670d109de67ac3e97bfb539e6cebca69403c89b6df2286f",
+  "verdict": "adequate",
+  "note": "This states one input rule: static combinators accept Promise members; Task and plain-value cases are separate.",
+  "reviewed_at": "2026-12-04T13:51:33.841Z"
+}

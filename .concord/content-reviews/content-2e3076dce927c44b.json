@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-2e3076dce927c44b",
+  "semantic_id": "s-459kfn",
+  "content_hash": "34c32513f0f2af36b2584d4d5cba65ce011d244a3f7b3f010dd29dfc7263ebee",
+  "verdict": "adequate",
+  "note": "One publishing obligation: publish the public package to npm; authentication is specified separately.",
+  "reviewed_at": "2026-12-04T18:20:12.576Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-745659f78552f287",
+  "semantic_id": "s-8ylmbf",
+  "content_hash": "d0b0008186ff3cefd0444433fa1b9c36b64a13be95cf741e06682a2519f643df",
+  "verdict": "needs-splitting",
+  "note": "The statement combines observer registration and same-instance return, which are independently testable.",
+  "reviewed_at": "2026-12-04T13:38:59.410Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-8de7bf0483afa716",
+  "semantic_id": "s-fq3jly",
+  "content_hash": "27a1d146a1599247e98dc99eaebb4d587496947c255c14397e2b8da60a6a90c4",
+  "verdict": "needs-splitting",
+  "note": "This combines package inclusion and repository-file exclusion, which can pass or fail independently; standard metadata is also unspecified.",
+  "reviewed_at": "2026-12-04T18:09:30.000Z"
+}

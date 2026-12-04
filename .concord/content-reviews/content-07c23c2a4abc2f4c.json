@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-07c23c2a4abc2f4c",
+  "semantic_id": "s-wv4cpg",
+  "content_hash": "3aa199c783a2a82bbf5229b1494824bb874fcb7d0acbffb22571b131943deea8",
+  "verdict": "adequate",
+  "note": "This states one derived-task rule: then forwards source Task reports unchanged; catch and finally are separate.",
+  "reviewed_at": "2026-12-04T13:50:39.377Z"
+}

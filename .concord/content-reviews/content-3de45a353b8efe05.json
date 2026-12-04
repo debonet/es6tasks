@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-3de45a353b8efe05",
+  "semantic_id": "s-2zrssx",
+  "content_hash": "d13e188a5e4c6127bc6d764c7a6479b066646418c80b0c261c8a2b2f966d3fb7",
+  "verdict": "adequate",
+  "note": "The statement is one obligation: npm test runs the Jest suite.",
+  "reviewed_at": "2026-12-04T18:09:21.339Z"
+}

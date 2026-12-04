@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-93a2c0ff7cdf98df",
+  "semantic_id": "s-m8smcm",
+  "content_hash": "2c92a6ad5d8597ddef2585b6844b333f7bcc2be27c26a227707546828518845e",
+  "verdict": "adequate",
+  "note": "This gives one command-to-outcome contract for npm run spec-coverage, including its working directory.",
+  "reviewed_at": "2026-12-04T13:24:10.411Z"
+}

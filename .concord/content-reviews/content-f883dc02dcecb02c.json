@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-f883dc02dcecb02c",
+  "semantic_id": "s-lou8ll",
+  "content_hash": "52a9d3e5589ac9ce1ef3f46d81646e7c02b36434e75a3dfa2af87d97b3afbf44",
+  "verdict": "adequate",
+  "note": "This states one delivery rule: earlier reports are not replayed to observers attached later.",
+  "reviewed_at": "2026-12-04T13:50:20.541Z"
+}

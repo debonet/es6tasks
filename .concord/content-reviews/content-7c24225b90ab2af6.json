@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-7c24225b90ab2af6",
+  "semantic_id": "m-92gel0",
+  "content_hash": "3b36a3c14f5b016281e9dd092f4a9d8ccfdbc78e9651c0d6519a94427e475476",
+  "verdict": "needs-context",
+  "note": "The motive quotes the combined-task contract but leaves vp undefined. Add its documented meaning as an array of Tasks, Promises, or non-promise values while preserving the quote.",
+  "reviewed_at": "2026-12-04T13:20:46.292Z"
+}

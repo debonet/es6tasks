@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-f5a20c1c2db806e0",
+  "semantic_id": "s-8fjdir",
+  "content_hash": "e90056af9d1c66cf023e39556b303960e66dfcc47a9b960c1c66b7ce95c94a60",
+  "verdict": "adequate",
+  "note": "This states one delivery rule: observers registered before delivery receive the report; the example illustrates it.",
+  "reviewed_at": "2026-12-04T13:49:55.219Z"
+}

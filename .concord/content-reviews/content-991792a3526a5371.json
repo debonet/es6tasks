@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-991792a3526a5371",
+  "semantic_id": "s-ajl714",
+  "content_hash": "729a24d4f65e60ad3a31d7ce65281c9b112323bf3bf2db70df2688b5bea1c3cb",
+  "verdict": "adequate",
+  "note": "This states one settlement rule: a pending thenable does not suppress reports before actual settlement.",
+  "reviewed_at": "2026-12-04T13:50:39.096Z"
+}

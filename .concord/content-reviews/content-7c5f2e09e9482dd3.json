@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-7c5f2e09e9482dd3",
+  "semantic_id": "s-iqnija",
+  "content_hash": "3e8bcc954dd143668746a453dbd4f8845714e53d657f8fdfb63fdf337e44a6cd",
+  "verdict": "adequate",
+  "note": "The wrapped function receives fReport as its first argument; forwarding of later arguments is a separate rule.",
+  "reviewed_at": "2026-12-04T13:48:01.933Z"
+}

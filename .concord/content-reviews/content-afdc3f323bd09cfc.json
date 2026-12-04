@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-afdc3f323bd09cfc",
+  "semantic_id": "s-w0w6jk",
+  "content_hash": "19a36e4bb664307d15d22f7a5f791f7ef4c33398217c6ef14194d7acbde27ef7",
+  "verdict": "adequate",
+  "note": "For Promise input, taskify returns a Task that adopts its settlement; Task and other-value cases are separate.",
+  "reviewed_at": "2026-12-04T13:48:38.474Z"
+}

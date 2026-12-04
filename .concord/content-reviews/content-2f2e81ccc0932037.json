@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-2f2e81ccc0932037",
+  "semantic_id": "s-qf8qk5",
+  "content_hash": "e5e049ba3ff44e90ec3e326aaacd94fe35298ee12f6141458c9cc440de1b8ed0",
+  "verdict": "needs-splitting",
+  "note": "The statement combines report-value identity and observer order, which can be verified independently.",
+  "reviewed_at": "2026-12-04T13:38:59.994Z"
+}

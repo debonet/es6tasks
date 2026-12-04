@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-433fc7079c8fa6ae",
+  "semantic_id": "s-06lggd",
+  "content_hash": "3439a917de134ec11cd0d23043b04227651e2968972ab903b270676fb4054944",
+  "verdict": "adequate",
+  "note": "One CI obligation: run the Jest suite before publication.",
+  "reviewed_at": "2026-12-04T18:20:11.937Z"
+}

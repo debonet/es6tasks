@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-d2018d3738712d16",
+  "semantic_id": "s-uwmp1i",
+  "content_hash": "665c114d2549253bf8c5af984c24945848c4a88dbd4472296fee7a7a3415e37c",
+  "verdict": "adequate",
+  "note": "The statement specifies one release trigger: pushing a version-matching tag triggers the publish workflow.",
+  "reviewed_at": "2026-12-04T18:11:37.933Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-b91b1b0a65156dbe",
+  "semantic_id": "s-uwmp1i",
+  "content_hash": "ba3c18d42f9cf9f17a220c8e0b7b3c22956d935894242e59195998747c11b412",
+  "verdict": "adequate",
+  "note": "One requirement: a versioned package tag triggers the publish workflow; tag validation and publication are separate requirements.",
+  "reviewed_at": "2026-12-04T18:14:02.007Z"
+}

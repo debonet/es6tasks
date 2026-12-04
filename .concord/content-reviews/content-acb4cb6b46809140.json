@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-acb4cb6b46809140",
+  "semantic_id": "s-um1b9q",
+  "content_hash": "f7f8d6709d9731258fdf3c06e0f6d1c83b36227d032c37937e5ea835c861d5bf",
+  "verdict": "needs-splitting",
+  "note": "The line groups reporting from fulfillment-handler results and rejection-handler results, which are independent cases.",
+  "reviewed_at": "2026-12-04T13:40:48.861Z"
+}

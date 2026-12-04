@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-b0673fc002879a21",
+  "semantic_id": "m-uikwpp",
+  "content_hash": "7a918287e4ce7dcedbecc648d53d584fbcbb83c9b721fa29d2a8d18805fc58db",
+  "verdict": "adequate",
+  "note": "The motive names the package and original v3 README source and includes enough API detail to identify its intended contract.",
+  "reviewed_at": "2026-12-04T13:20:45.989Z"
+}

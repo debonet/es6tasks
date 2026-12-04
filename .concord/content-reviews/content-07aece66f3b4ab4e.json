@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-07aece66f3b4ab4e",
+  "semantic_id": "s-kww7pb",
+  "content_hash": "e336f64921fdccd538eda96dd9f4bada32ef9a0fc7f679c17f44dd95d609817e",
+  "verdict": "adequate",
+  "note": "This states one ordering rule: reports from one task are delivered in emission order.",
+  "reviewed_at": "2026-12-04T13:50:28.413Z"
+}

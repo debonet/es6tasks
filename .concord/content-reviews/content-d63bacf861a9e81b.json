@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-d63bacf861a9e81b",
+  "semantic_id": "s-un1x1x",
+  "content_hash": "b153fe78792054d18d1f3331e5251b73777c3721f5be4333e2ef2e68d2016e5b",
+  "verdict": "adequate",
+  "note": "This statement defines one settlement equivalence for Task.reject(reason) and Promise.reject(reason).",
+  "reviewed_at": "2026-12-04T13:37:40.960Z"
+}

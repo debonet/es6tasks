@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-07614339c39c8601",
+  "semantic_id": "s-gc8551",
+  "content_hash": "bb60337e0892cff61fcdc0314b15da498106c50211b8f72b399d08f2c13350ba",
+  "verdict": "adequate",
+  "note": "This specifies one combinator contract: Task.race matches Promise.race settlement behavior.",
+  "reviewed_at": "2026-12-04T13:52:18.551Z"
+}

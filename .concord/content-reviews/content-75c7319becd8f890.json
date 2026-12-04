@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-75c7319becd8f890",
+  "semantic_id": "m-8fos63",
+  "content_hash": "5a3e27a84aa0f48678b926171fef6bc79398dfb07c618948f2ca0f7551eaee47",
+  "verdict": "adequate",
+  "note": "The motive directly quotes the relevant observer and timing language from the original human-written v3 README and identifies its package and source commit.",
+  "reviewed_at": "2026-12-04T13:20:50.387Z"
+}

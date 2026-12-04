@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-16a17b3471d0aed8",
+  "semantic_id": "s-06lggd",
+  "content_hash": "282cd09e31e2747d897a1565029823c11908b83ed6cd38aeaeb360bcc1ff423e",
+  "verdict": "adequate",
+  "note": "One CI gate: the Jest suite runs before publication.",
+  "reviewed_at": "2026-12-04T18:14:02.939Z"
+}

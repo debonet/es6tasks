@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-be1d28aedb80ec87",
+  "semantic_id": "s-zsnpcu",
+  "content_hash": "7699555916a36ba9441e0fb36b480c31964e7745bcf68ba374ba37e23c46c129",
+  "verdict": "adequate",
+  "note": "One CI gate: concord spec-coverage runs before publication.",
+  "reviewed_at": "2026-12-04T18:14:03.247Z"
+}

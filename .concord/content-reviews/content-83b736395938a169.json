@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-83b736395938a169",
+  "semantic_id": "s-w0w6jk",
+  "content_hash": "2632b0f7a19890c1657e2a8db49fad3b58e4bfade5c87858def0476ac20493c8",
+  "verdict": "adequate",
+  "note": "For Promise inputs, taskify returns a Task adopting the Promise settlement; this is one contract.",
+  "reviewed_at": "2026-12-04T13:38:23.499Z"
+}

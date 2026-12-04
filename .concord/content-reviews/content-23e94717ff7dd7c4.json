@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-23e94717ff7dd7c4",
+  "semantic_id": "m-8fos63",
+  "content_hash": "40a2458027a964ae071464c8eb80153691608fac8bafaf65d3e5285f21dd73f9",
+  "verdict": "adequate",
+  "note": "The motive quotes the package v3 README source for its intent; the specified behavior is self-contained.",
+  "reviewed_at": "2026-12-04T13:45:01.292Z"
+}

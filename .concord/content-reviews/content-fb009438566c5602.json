@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-fb009438566c5602",
+  "semantic_id": "s-i8iiie",
+  "content_hash": "ebb8b0365171ab3ba72de74d4cdc8a061b89d46c2462745ba84bdc48d3756df3",
+  "verdict": "needs-splitting",
+  "note": "The statement combines four Promise combinators whose settlement contracts can be tested independently.",
+  "reviewed_at": "2026-12-04T13:40:54.751Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-a44d410e7c5c26c9",
+  "semantic_id": "m-7z6fjo",
+  "content_hash": "7af6668f7d4b751a4148b227a572dc8dd215c6f894b8fe689b57cfbf167df284",
+  "verdict": "adequate",
+  "note": "The motive records the source and current behavior for report forwarding through parent and returned tasks, including per-task suppression.",
+  "reviewed_at": "2026-12-04T13:24:07.848Z"
+}

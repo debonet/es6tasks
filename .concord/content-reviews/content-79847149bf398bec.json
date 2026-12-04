@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-79847149bf398bec",
+  "semantic_id": "s-7t6utj",
+  "content_hash": "2ed63faf46d2f85b8f3d9a3ab58826c44fd9b794404322b8ffd3dcbbec0b9305",
+  "verdict": "adequate",
+  "note": "One package-content obligation: include src/es6tasks.js.",
+  "reviewed_at": "2026-12-04T18:20:12.899Z"
+}

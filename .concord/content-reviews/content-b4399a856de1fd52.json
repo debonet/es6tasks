@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-b4399a856de1fd52",
+  "semantic_id": "s-ajl714",
+  "content_hash": "adc793e420b92ffa9dbeb326b8e2d0f95b0ec0e6afca2d8abce48708dbe53918",
+  "verdict": "adequate",
+  "note": "Resolving with a pending thenable does not settle the Task early, so reports continue until actual settlement.",
+  "reviewed_at": "2026-12-04T13:40:08.884Z"
+}

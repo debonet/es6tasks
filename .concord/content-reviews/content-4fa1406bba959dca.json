@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-4fa1406bba959dca",
+  "semantic_id": "s-krysn8",
+  "content_hash": "43ec590c95709b3847ef8128286405fd4c6dfc11cd8fb0f117b812dab2d7b693",
+  "verdict": "adequate",
+  "note": "One obligation: publish the public package through GitHub OIDC trusted publishing; the token prohibition is separate.",
+  "reviewed_at": "2026-12-04T18:15:52.880Z"
+}

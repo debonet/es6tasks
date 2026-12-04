@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-1166b2b5b6d8418d",
+  "semantic_id": "s-t9v4gu",
+  "content_hash": "b6b6c85cbc7bf9b5495cde8ca9af8c0270ade04e572d92a3240db7a29381f995",
+  "verdict": "needs-splitting",
+  "note": "The statement combines separately testable finally outcomes for fulfillment values and rejection reasons.",
+  "reviewed_at": "2026-12-04T13:37:36.557Z"
+}

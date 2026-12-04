@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-674b5337efd5809b",
+  "semantic_id": "s-m8smcm",
+  "content_hash": "e463e70562da46d27e87959a1e7bbc250deab98205c81dfe439a7e2869c0b9b7",
+  "verdict": "adequate",
+  "note": "The statement specifies one command contract: npm run spec-coverage runs concord spec-coverage from the project root.",
+  "reviewed_at": "2026-12-04T18:11:37.324Z"
+}

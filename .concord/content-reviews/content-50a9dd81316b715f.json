@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-50a9dd81316b715f",
+  "semantic_id": "s-ksbgxi",
+  "content_hash": "4e50f6f2e228554a187969841c1b8f91d5dc743082a924f2dea6caece1711e87",
+  "verdict": "needs-splitting",
+  "note": "The four named tarball files can be present or missing independently, so each inclusion requires its own obligation.",
+  "reviewed_at": "2026-12-04T18:16:12.852Z"
+}

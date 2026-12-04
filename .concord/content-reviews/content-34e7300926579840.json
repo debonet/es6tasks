@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-34e7300926579840",
+  "semantic_id": "s-n907qr",
+  "content_hash": "90d6b93cf8eac7c9e7e263c42666c32aeabe73f4da2af1e443794a9561effb50",
+  "verdict": "adequate",
+  "note": "This specifies one Task.async outcome: fulfillment follows the wrapped function returned promise.",
+  "reviewed_at": "2026-12-04T13:48:10.170Z"
+}

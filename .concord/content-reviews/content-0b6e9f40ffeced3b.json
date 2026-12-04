@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-0b6e9f40ffeced3b",
+  "semantic_id": "s-dgjcrd",
+  "content_hash": "53f9ae09b74068480c2f273cda118713c44df8cece5f48347af031d82298d652",
+  "verdict": "needs-splitting",
+  "note": "Exclusion of tooling, tests, and specifications consists of three independent package-content obligations; each could fail independently.",
+  "reviewed_at": "2026-12-04T18:14:21.307Z"
+}

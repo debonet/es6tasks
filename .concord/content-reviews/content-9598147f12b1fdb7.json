@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-9598147f12b1fdb7",
+  "semantic_id": "s-2zrssx",
+  "content_hash": "294485cc14fd1cf528da0bd357f3eae062e81da2437392d44ba41e54cebb96be",
+  "verdict": "adequate",
+  "note": "This states one command contract: npm test runs the Jest suite.",
+  "reviewed_at": "2026-12-04T13:46:08.602Z"
+}

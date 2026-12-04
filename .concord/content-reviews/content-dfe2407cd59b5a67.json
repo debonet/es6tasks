@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-dfe2407cd59b5a67",
+  "semantic_id": "s-4sjrqf",
+  "content_hash": "1f03a774c14f553c8f914c56b95512b5086c0ed5aa284367c1e2b0b15b6ac88f",
+  "verdict": "adequate",
+  "note": "One package-content rule: exclude repository tooling; test and specification exclusions are stated separately.",
+  "reviewed_at": "2026-12-04T18:20:18.866Z"
+}

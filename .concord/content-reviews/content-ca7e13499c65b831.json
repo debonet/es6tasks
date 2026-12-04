@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-ca7e13499c65b831",
+  "semantic_id": "s-zlpq28",
+  "content_hash": "f0a691917dd018e7435dcb174cb85b7960ff9fd442d5b7c9ade4512076e74782",
+  "verdict": "needs-splitting",
+  "note": "The statement groups accepted input categories that can be supported independently.",
+  "reviewed_at": "2026-12-04T13:41:04.604Z"
+}

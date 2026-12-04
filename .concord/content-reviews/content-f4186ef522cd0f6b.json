@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-f4186ef522cd0f6b",
+  "semantic_id": "s-s7mckj",
+  "content_hash": "2c8fabc36669bb58e373d94fdac778d6db927a5a5611fba5478f84e8fbe20b14",
+  "verdict": "adequate",
+  "note": "This specifies one report-shape requirement: report contains the original value.",
+  "reviewed_at": "2026-12-04T13:52:19.416Z"
+}

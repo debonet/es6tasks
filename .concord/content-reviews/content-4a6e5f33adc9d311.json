@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-4a6e5f33adc9d311",
+  "semantic_id": "s-krysn8",
+  "content_hash": "2cf640907a0b0464953fd19afc6fe4895e3b6470d8790bf6c1fa6834465e75f0",
+  "verdict": "adequate",
+  "note": "One requirement: publish the public npm package through GitHub OIDC trusted publishing.",
+  "reviewed_at": "2026-12-04T18:11:48.396Z"
+}

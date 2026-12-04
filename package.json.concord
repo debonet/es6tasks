@@ -1,0 +1,35 @@
+--- a/package.json
++++ b/package.json
+@@ -2,1 +2,3 @@
+   "name": "@debonet/es6tasks",
++@implements s-4b0njf@814e1d7
++@tested-by #t-nn4sbt
+@@ -3,1 +5,3 @@
+   "version": "4.0.1",
++@implements s-esbypg@0fb8c7c
++@tested-by #t-nn4sbt
+@@ -5,1 +9,3 @@
+   "main": "src/es6tasks.js",
++@implements s-nfgx6h@01764a4
++@tested-by #t-axzdmc
+@@ -7,1 +13,3 @@
+     "test": "jest test/*test*",
++@implements s-2zrssx@861a57f
++@tested-by #t-gh89qd
+@@ -8,1 +16,3 @@
+     "validate": "concord validate",
++@implements s-iynx3h@f6549b7
++@tested-by #t-gh89qd
+@@ -9,1 +19,3 @@
+     "spec-coverage": "concord spec-coverage"
++@implements s-m8smcm@d01b433
++@tested-by #t-gh89qd
+@@ -10,0 +23,8 @@
++@implements s-7t6utj@1bc4bf4
++@implements s-qwqp6q@17ef536
++@implements s-44abp7@3a2a585
++@implements s-wf2npc@a76170e
++@implements s-4sjrqf@e41a46c
++@implements s-te4xk3@0131edb
++@implements s-7yz2y6@13e4af9
++@tested-by #t-a3nx1s

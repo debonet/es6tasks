@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-2cd397a2a92c0d31",
+  "semantic_id": "s-iynx3h",
+  "content_hash": "f27ad955cc3d28451ffd72fd80fe6113afe1c42ddc9bfb237bf66373eaf88f88",
+  "verdict": "adequate",
+  "note": "This gives one command-to-outcome contract for npm run validate, confirmed by package.json.",
+  "reviewed_at": "2026-12-04T13:24:10.082Z"
+}

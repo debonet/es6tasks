@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-531a6a921f12a0e1",
+  "semantic_id": "s-qh11lb",
+  "content_hash": "b942d2423a014a4fc285afe21724d5618e0b3f0d523dade6100c7f8fd2ddf540",
+  "verdict": "adequate",
+  "note": "This states one rule: a combined Task stops emitting member reports after settlement.",
+  "reviewed_at": "2026-12-04T13:41:36.242Z"
+}

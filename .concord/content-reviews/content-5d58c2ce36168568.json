@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-5d58c2ce36168568",
+  "semantic_id": "s-nq6axy",
+  "content_hash": "655220a2a7666cfec6615e52517873a114fdd84794e9821011a892438d180e7c",
+  "verdict": "adequate",
+  "note": "This specifies one finally outcome: normal completion of f preserves the source fulfillment value.",
+  "reviewed_at": "2026-12-04T13:47:13.846Z"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-017667747a3f2dbe",
+  "semantic_id": "s-4q3653",
+  "content_hash": "339a9b71e98598e4c3b9dbdd71989d8545bb1deff5de4edf2ee482128fb7208c",
+  "verdict": "adequate",
+  "note": "This specifies one forwarding case: a rejection handler returned Task contributes reports to the derived task.",
+  "reviewed_at": "2026-12-04T13:51:25.275Z"
+}

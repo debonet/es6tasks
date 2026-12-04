@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-fcd776dc932a378b",
+  "semantic_id": "s-7c5lcb",
+  "content_hash": "e2f5295d027610eaac0f5b2529986fd42b5717661bb5a0ed70f88621e620b3ed",
+  "verdict": "adequate",
+  "note": "This states one delivery rule: reports emitted before settlement are delivered.",
+  "reviewed_at": "2026-12-04T13:50:28.995Z"
+}

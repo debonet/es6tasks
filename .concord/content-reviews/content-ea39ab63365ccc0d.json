@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "id": "content-ea39ab63365ccc0d",
+  "semantic_id": "s-oxnyiz",
+  "content_hash": "4c96eea905344cadbf89d4a4a1a187942e1a264384acbc1f9b0e3aa14713b604",
+  "verdict": "adequate",
+  "note": "One security requirement: the publish workflow excludes a long-lived npm token.",
+  "reviewed_at": "2026-12-04T18:14:07.010Z"
+}
